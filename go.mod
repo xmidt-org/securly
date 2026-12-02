@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/securly instead.
 module github.com/xmidt-org/securly
 
 go 1.25.0
